@@ -1,0 +1,14 @@
+# OpenSCAD render output at the repo root; examples/ and docs/ are tracked.
+/*.stl
+/*.3mf
+/*.off
+/*.amf
+/*.png
+/*.csg
+
+# OpenSCAD editor leftovers
+*.scad.bak
+*~
+.*.swp
+
+__pycache__/
